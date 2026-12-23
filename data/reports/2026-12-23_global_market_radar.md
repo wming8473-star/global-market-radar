@@ -5,6 +5,18 @@
 > 本报告基于公开 RSS 信息和本地规则生成，只做产业链观察和风险提示，不构成投资建议。
 
 ## 一、高影响事件
+### 10-year Treasury yield rises above 5.02% as inflation remains elevated
+- 来源：CNBC World | 时间：2026-12-23T14:23:44+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html
+- 摘要：原文要点：Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.
+- 产业链推演：美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：黄金、成长风格、创新药、半导体
+- 负向方向：高负债行业、房地产链
+- 影响周期：情绪 T+0至T+2，权益估值和成长风格先定价；价格 1-4周，美元、美债、黄金和全球资金流重新平衡；经营 1-2个季度，融资成本和需求侧逐步反馈；业绩 2个季度以上，企业利润影响滞后确认
+- A股观察映射：黄金、成长风格、创新药
+- 交易观察：仅作观察映射：短线关注T+0至T+2，权益估值和成长风格先定价内黄金、成长风格、创新药、半导体的情绪强弱，同时跟踪高负债行业、房地产链是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
+
 ### Japan’s megabanks are betting billions on India’s credit boom
 - 来源：CNBC World | 时间：2026-12-23T05:07:39+00:00 | 分类：汇率 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html
@@ -41,6 +53,20 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内出口链、银行外汇业务的情绪强弱，同时跟踪航空、造纸、美元负债较高企业、黄金是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
 
+### Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy
+- 来源：MarketWatch | 时间：2026-12-23T14:25:00+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories
+- 摘要：原文要点：The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four years.
+- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
+
+美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：油气开采、油服工程、煤化工替代、黄金、成长风格、创新药、半导体
+- 负向方向：航空、物流、化纤、塑料制品、高负债行业、房地产链
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：油气开采、油服工程、黄金、成长风格、创新药、航空
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代、黄金、成长风格的情绪强弱，同时跟踪航空、物流、化纤、塑料制品、高负债行业是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
+
 ### Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid
 - 来源：Nvidia Blog | 时间：2026-12-03T23:41:53+00:00 | 分类：AI算力 | 影响级别：高
 - 链接：https://blogs.nvidia.com/blog/grid-data-centers/
@@ -55,10 +81,10 @@
 
 
 ## 二、宏观与汇率
-### China's record-low bond yields are stoking worries of a Japan-style stagnation
-- 来源：CNBC World | 时间：2026-12-22T02:48:32+00:00 | 分类：宏观 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html
-- 摘要：原文要点：With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.
+### Core inflation accelerated to a three-year high, Fed’s preferred measure shows
+- 来源：CNBC World | 时间：2026-12-23T14:20:19+00:00 | 分类：宏观 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/pce-inflation-november.html
+- 摘要：原文要点：Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -66,6 +92,32 @@
 - A股观察映射：暂无明确映射
 - 交易观察：仅作观察映射：短线关注T+0至T+2，权益估值和成长风格先定价内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### 10-year Treasury yield rises above 5.02% as inflation remains elevated
+- 来源：CNBC World | 时间：2026-12-23T14:23:44+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html
+- 摘要：原文要点：Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.
+- 产业链推演：美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：黄金、成长风格、创新药、半导体
+- 负向方向：高负债行业、房地产链
+- 影响周期：情绪 T+0至T+2，权益估值和成长风格先定价；价格 1-4周，美元、美债、黄金和全球资金流重新平衡；经营 1-2个季度，融资成本和需求侧逐步反馈；业绩 2个季度以上，企业利润影响滞后确认
+- A股观察映射：黄金、成长风格、创新药
+- 交易观察：仅作观察映射：短线关注T+0至T+2，权益估值和成长风格先定价内黄金、成长风格、创新药、半导体的情绪强弱，同时跟踪高负债行业、房地产链是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
+
+### Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy
+- 来源：MarketWatch | 时间：2026-12-23T14:25:00+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories
+- 摘要：原文要点：The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end 2026 with the highest inflation rate in four years.
+- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
+
+美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：油气开采、油服工程、煤化工替代、黄金、成长风格、创新药、半导体
+- 负向方向：航空、物流、化纤、塑料制品、高负债行业、房地产链
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：油气开采、油服工程、黄金、成长风格、创新药、航空
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代、黄金、成长风格的情绪强弱，同时跟踪航空、物流、化纤、塑料制品、高负债行业是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### Japan’s megabanks are betting billions on India’s credit boom
 - 来源：CNBC World | 时间：2026-12-23T05:07:39+00:00 | 分类：汇率 | 影响级别：高
@@ -93,30 +145,6 @@
 
 
 ## 三、AI算力与半导体
-### Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
-- 来源：CNBC World | 时间：2026-12-23T06:00:01+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
-- 摘要：原文要点：The chip giant has been given the nickname the "central bank of AI."
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say
-- 来源：CNBC World | 时间：2026-12-23T04:45:19+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html
-- 摘要：原文要点：Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
 ### Trump leaves open whether he’ll sign AI chip export control bill
 - 来源：CNBC World | 时间：2026-12-22T22:38:03+00:00 | 分类：AI算力 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
@@ -129,58 +157,82 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
+### Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
+- 来源：CNBC World | 时间：2026-12-23T08:46:15+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+- 摘要：原文要点：The chip giant has been given the nickname the "central bank of AI."
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### America's relationships and global order will be tested in 2027's electoral supercycle
+- 来源：CNBC World | 时间：2026-12-23T07:17:30+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html
+- 摘要：原文要点：From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
+- 来源：CNBC World | 时间：2026-12-23T14:53:32+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html
+- 摘要：原文要点：A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### AI chip curbs await Trump’s call as China reportedly weighs retaliation
+- 来源：CNBC World | 时间：2026-12-23T11:12:49+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html
+- 摘要：原文要点：Investors are anticipating Trump's final decision on a chip export bill, as a report emerges of possible retaliation measures from China.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### AI enters its voice era as OpenAI, Anthropic and Meta vie to win users
+- 来源：CNBC World | 时间：2026-12-23T12:00:01+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
+- 摘要：原文要点：AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say
+- 来源：CNBC Technology | 时间：2026-12-23T04:45:19+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html
+- 摘要：原文要点：Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
 ### Bitcoin rallies after Anthropic research appears to temper quantum jitters
-- 来源：CNBC World | 时间：2026-12-23T00:08:53+00:00 | 分类：AI算力 | 影响级别：中
+- 来源：CNBC Technology | 时间：2026-12-23T00:08:53+00:00 | 分类：AI算力 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html
 - 摘要：原文要点：Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027
-- 来源：CNBC World | 时间：2026-12-22T12:54:40+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html
-- 摘要：原文要点：Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion
-- 来源：CNBC Technology | 时间：2026-12-22T16:32:32+00:00 | 分类：AI算力 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html
-- 摘要：原文要点：After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.
-- 产业链推演：美元指数：美元走强通常压制以美元计价的大宗商品和黄金，同时增加进口成本与美元债压力；出口链可能因人民币相对走弱获得结算优势。需观察人民币中间价、外资流向和企业套保情况。
-- 正向方向：出口链、银行外汇业务
-- 负向方向：航空、造纸、美元负债较高企业、黄金
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：出口链、航空、造纸、黄金
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内出口链、银行外汇业务的情绪强弱，同时跟踪航空、造纸、美元负债较高企业、黄金是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
-
-### ‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays
-- 来源：CNBC Technology | 时间：2026-12-22T00:12:34+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html
-- 摘要：原文要点：CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees
-- 来源：CNBC Technology | 时间：2026-12-21T20:09:14+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html
-- 摘要：原文要点：Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -195,34 +247,34 @@
 
 
 ## 五、地缘风险
+### Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’
+- 来源：CNBC World | 时间：2026-12-23T11:06:44+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html
+- 摘要：原文要点：U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a "large-scale trade war."
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia
+- 来源：CNBC World | 时间：2026-12-23T09:44:20+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html
+- 摘要：原文要点：The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
 ### Trump says 'no immediate plan' for new military action against Iran
 - 来源：CNBC World | 时间：2026-12-23T03:11:07+00:00 | 分类：地缘 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html
 - 摘要：原文要点：Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño
-- 来源：CNBC World | 时间：2026-12-22T05:53:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html
-- 摘要：原文要点：Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### War, upsets and upheaval: Defining geopolitical moments of 2026
-- 来源：CNBC World | 时间：2026-12-21T07:22:50+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html
-- 摘要：原文要点：From the war in Iran to electoral results around the world, here's a look back at the events that have transpired over 2026.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -243,10 +295,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
-- 来源：MarketWatch | 时间：2026-12-22T21:00:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
-- 摘要：原文要点：The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.
+### ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
+- 来源：MarketWatch | 时间：2026-12-23T13:00:00+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
+- 摘要：原文要点：“I have no other income beyond Social Security, which I started receiving at 62.”
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -269,7 +321,7 @@
 
 
 ## 六、A股可能受影响方向
-出口链、银行外汇业务、航空、造纸、美元负债较高企业、黄金、跨境电商、半导体设备、半导体材料、精密零部件、受限晶圆厂、晶圆代工、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
+黄金、成长风格、创新药、半导体、高负债行业、房地产链、银行、出口链、银行外汇业务、航空、造纸、美元负债较高企业、跨境电商、半导体设备、半导体材料、精密零部件、受限晶圆厂、晶圆代工、油气开采、油服工程、煤化工替代、物流、化纤、塑料制品、炼化、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
 
 ## 七、明日观察重点
 - 验证国际期货价格、美元指数、美债收益率与A股相关板块是否同向确认。

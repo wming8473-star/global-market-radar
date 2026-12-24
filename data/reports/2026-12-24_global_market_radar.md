@@ -80,7 +80,7 @@
 - 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails
-- 来源：MarketWatch | 时间：2026-12-24T02:52:00+00:00 | 分类：宏观 | 影响级别：中
+- 来源：MarketWatch | 时间：2026-12-24T13:05:00+00:00 | 分类：宏观 | 影响级别：中
 - 链接：https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories
 - 摘要：原文要点：As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
@@ -104,9 +104,21 @@
 - 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses
-- 来源：CNBC World | 时间：2026-12-24T00:40:47+00:00 | 分类：海外股市 | 影响级别：低
+- 来源：CNBC World | 时间：2026-12-24T13:43:10+00:00 | 分类：海外股市 | 影响级别：低
 - 链接：https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html
-- 摘要：原文要点：Bitmine is down about 51% this year, while ether is down 48%.
+- 摘要：原文要点：Bitmine is down about 51% this year, while ether has fallen 48%.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+3；价格 1-2周；经营 1-3个月；业绩 1个季度以上
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+3内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.
+- 来源：MarketWatch | 时间：2026-12-24T13:15:00+00:00 | 分类：海外股市 | 影响级别：低
+- 链接：https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories
+- 摘要：原文要点：Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -177,18 +189,6 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### Trump leaves open whether he’ll sign AI chip export control bill
-- 来源：CNBC World | 时间：2026-12-23T16:04:16+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
-- 摘要：原文要点：Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
 ### ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
 - 来源：CNBC Technology | 时间：2026-12-23T17:10:38+00:00 | 分类：AI算力 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
@@ -205,6 +205,18 @@
 - 来源：CNBC Technology | 时间：2026-12-23T12:00:01+00:00 | 分类：AI算力 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html
 - 摘要：原文要点：AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker
+- 来源：CNBC Technology | 时间：2026-12-23T08:46:15+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html
+- 摘要：原文要点：The chip giant has been given the nickname the "central bank of AI."
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -259,30 +271,6 @@
 - 来源：CNBC Technology | 时间：2026-12-23T11:06:44+00:00 | 分类：地缘 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html
 - 摘要：原文要点：U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a "large-scale trade war."
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
-- 来源：MarketWatch | 时间：2026-12-24T00:45:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
-- 摘要：原文要点：“I have no other income beyond Social Security, which I started receiving at 62.”
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
-- 来源：MarketWatch | 时间：2026-12-23T21:30:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
-- 摘要：原文要点：The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无

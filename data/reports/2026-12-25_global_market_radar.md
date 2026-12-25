@@ -54,7 +54,7 @@
 - 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
 
 ### Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-- 来源：CNBC World | 时间：2026-12-23T21:02:02+00:00 | 分类：宏观 | 影响级别：高
+- 来源：CNBC Technology | 时间：2026-12-23T21:02:02+00:00 | 分类：宏观 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
 - 摘要：原文要点：Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
 - 产业链推演：美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
@@ -104,7 +104,7 @@
 - 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand
-- 来源：CNBC World | 时间：2026-12-23T21:02:02+00:00 | 分类：宏观 | 影响级别：高
+- 来源：CNBC Technology | 时间：2026-12-23T21:02:02+00:00 | 分类：宏观 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html
 - 摘要：原文要点：Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.
 - 产业链推演：美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
@@ -141,10 +141,34 @@
 
 
 ## 三、AI算力与半导体
+### AI is accelerating cyberattacks. The playbook looks familiar
+- 来源：CNBC World | 时间：2026-12-25T12:00:01+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html
+- 摘要：原文要点：Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
 ### America's relationships and global order will be tested in 2027's electoral supercycle
 - 来源：CNBC World | 时间：2026-12-23T07:17:30+00:00 | 分类：AI算力 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html
 - 摘要：原文要点：From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power
+- 来源：CNBC World | 时间：2026-12-23T16:40:33+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html
+- 摘要：原文要点：A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -213,30 +237,6 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’
-- 来源：CNBC Technology | 时间：2026-12-23T21:37:12+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html
-- 摘要：原文要点：After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
-- 来源：CNBC Technology | 时间：2026-12-23T17:10:38+00:00 | 分类：AI算力 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html
-- 摘要：原文要点：ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.
-- 产业链推演：半导体设备：半导体设备消息通常影响国产替代、晶圆厂CapEx和先进制程预期。上游精密零部件、光学和真空系统受订单拉动；中游设备公司看招标和验收；下游晶圆厂受制裁、交期和资金开支约束。
-- 正向方向：半导体设备、半导体材料、精密零部件
-- 负向方向：受限晶圆厂
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：半导体设备、半导体材料
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内半导体设备、半导体材料、精密零部件的情绪强弱，同时跟踪受限晶圆厂是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
-
 
 ## 四、能源与大宗商品
 ### Copper faces a $332 billion mining investment gap even as prices slide
@@ -290,21 +290,9 @@
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
 ### ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
-- 来源：MarketWatch | 时间：2026-12-24T21:15:00+00:00 | 分类：地缘 | 影响级别：中
+- 来源：MarketWatch | 时间：2026-12-25T13:30:00+00:00 | 分类：地缘 | 影响级别：中
 - 链接：https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
 - 摘要：原文要点：“I have no other income beyond Social Security, which I started receiving at 62.”
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### Sound smart at your holiday table with these conversation starters around AI, wealth and more
-- 来源：MarketWatch | 时间：2026-12-24T18:24:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories
-- 摘要：原文要点：Worried about awkward silence? Make small talk with the best of MarketWatch.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无

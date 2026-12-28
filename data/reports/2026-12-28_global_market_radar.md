@@ -5,18 +5,6 @@
 > 本报告基于公开 RSS 信息和本地规则生成，只做产业链观察和风险提示，不构成投资建议。
 
 ## 一、高影响事件
-### Lawmakers recoil from potential war with Cuba, as Trump intensifies threats
-- 来源：CNBC World | 时间：2026-12-27T22:45:36+00:00 | 分类：地缘 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html
-- 摘要：原文要点：Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.
-- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
-- 正向方向：油气开采、油服工程、煤化工替代
-- 负向方向：航空、物流、化纤、塑料制品
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：油气开采、油服工程、航空
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代的情绪强弱，同时跟踪航空、物流、化纤、塑料制品是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
-
 ### Japan’s megabanks are betting billions on India’s credit boom
 - 来源：CNBC World | 时间：2026-12-28T02:01:54+00:00 | 分类：汇率 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html
@@ -27,6 +15,20 @@
 - 影响周期：情绪 T+0至T+2，出口、航空、造纸等方向先反应；价格 1-2周，套保、进口成本和结算价格开始调整；经营 1-3个月，订单利润率和费用端体现；业绩 1个季度以上，汇兑损益需财报验证
 - A股观察映射：出口链、航空、造纸、黄金
 - 交易观察：仅作观察映射：短线关注T+0至T+2，出口、航空、造纸等方向先反应内出口链、银行外汇业务的情绪强弱，同时跟踪航空、造纸、美元负债较高企业、黄金是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
+
+### Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.
+- 来源：MarketWatch | 时间：2026-12-28T15:01:00+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories
+- 摘要：原文要点：Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.
+- 产业链推演：黄金：金价上涨通常对应降息预期、避险需求或美元走弱，黄金矿山利润弹性直接；黄金珠宝零售可能因终端价格抬升承压。需同时观察实际利率、美元指数和央行购金节奏。
+
+美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：黄金矿山、贵金属、黄金、成长风格、创新药、半导体
+- 负向方向：黄金珠宝零售、高负债行业、房地产链
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：黄金矿山、贵金属、黄金、成长风格、创新药
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内黄金矿山、贵金属、黄金、成长风格、创新药的情绪强弱，同时跟踪黄金珠宝零售、高负债行业、房地产链是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid
@@ -44,7 +46,7 @@
 
 ## 二、宏观与汇率
 ### The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates
-- 来源：CNBC World | 时间：2026-12-28T02:29:02+00:00 | 分类：宏观 | 影响级别：中
+- 来源：CNBC World | 时间：2026-12-28T14:33:25+00:00 | 分类：宏观 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html
 - 摘要：原文要点："The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy": Trump
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
@@ -54,6 +56,20 @@
 - A股观察映射：暂无明确映射
 - 交易观察：仅作观察映射：短线关注T+0至T+2，权益估值和成长风格先定价内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
+### Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.
+- 来源：MarketWatch | 时间：2026-12-28T15:01:00+00:00 | 分类：宏观 | 影响级别：高
+- 链接：https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories
+- 摘要：原文要点：Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.
+- 产业链推演：黄金：金价上涨通常对应降息预期、避险需求或美元走弱，黄金矿山利润弹性直接；黄金珠宝零售可能因终端价格抬升承压。需同时观察实际利率、美元指数和央行购金节奏。
+
+美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
+- 正向方向：黄金矿山、贵金属、黄金、成长风格、创新药、半导体
+- 负向方向：黄金珠宝零售、高负债行业、房地产链
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：黄金矿山、贵金属、黄金、成长风格、创新药
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内黄金矿山、贵金属、黄金、成长风格、创新药的情绪强弱，同时跟踪黄金珠宝零售、高负债行业、房地产链是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
 
 ### Japan’s megabanks are betting billions on India’s credit boom
 - 来源：CNBC World | 时间：2026-12-28T02:01:54+00:00 | 分类：汇率 | 影响级别：高
@@ -79,24 +95,12 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+3内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.
-- 来源：MarketWatch | 时间：2026-12-27T18:29:00+00:00 | 分类：海外股市 | 影响级别：低
-- 链接：https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories
-- 摘要：原文要点：Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3；价格 1-2周；经营 1-3个月；业绩 1个季度以上
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
 
 ## 三、AI算力与半导体
-### Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
-- 来源：CNBC World | 时间：2026-12-28T04:04:59+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
-- 摘要：原文要点：Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.
+### How the world’s super rich are investing in 2027 — and what they’re avoiding
+- 来源：CNBC World | 时间：2026-12-28T06:00:01+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html
+- 摘要：原文要点：The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -105,10 +109,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### How the world’s super rich are investing in 2027 — and what they’re avoiding
-- 来源：CNBC World | 时间：2026-12-28T06:00:01+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html
-- 摘要：原文要点：The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.
+### Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds
+- 来源：CNBC World | 时间：2026-12-28T17:16:45+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
+- 摘要：原文要点：Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -195,17 +199,17 @@
 
 
 ## 五、地缘风险
-### Lawmakers recoil from potential war with Cuba, as Trump intensifies threats
-- 来源：CNBC World | 时间：2026-12-27T22:45:36+00:00 | 分类：地缘 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html
-- 摘要：原文要点：Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.
-- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
-- 正向方向：油气开采、油服工程、煤化工替代
-- 负向方向：航空、物流、化纤、塑料制品
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：油气开采、油服工程、航空
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代的情绪强弱，同时跟踪航空、物流、化纤、塑料制品是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
+### Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island
+- 来源：CNBC World | 时间：2026-12-28T18:03:11+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html
+- 摘要：原文要点：Trump called the strike on Cuba a "complete success," but suggested that further U.S. military action was still on the table.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
 ### Iran's nuclear activities are 'stronger than before,' atomic energy chief says
 - 来源：CNBC World | 时间：2026-12-27T13:42:06+00:00 | 分类：地缘 | 影响级别：中
@@ -255,10 +259,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits
-- 来源：CNBC Technology | 时间：2026-12-23T21:55:01+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html
-- 摘要：原文要点：SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.
+### Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life
+- 来源：MarketWatch | 时间：2026-12-28T17:06:00+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories
+- 摘要：原文要点：The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -267,10 +271,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### ‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?
-- 来源：MarketWatch | 时间：2026-12-28T01:02:00+00:00 | 分类：地缘 | 影响级别：中
-- 链接：https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories
-- 摘要：原文要点：“I have no other income beyond Social Security, which I started receiving at 62.”
+### These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb
+- 来源：MarketWatch | 时间：2026-12-28T15:15:00+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories
+- 摘要：原文要点：Go West? Maybe. Go to a military town? Think about it.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -280,7 +284,7 @@
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
 ### ‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?
-- 来源：MarketWatch | 时间：2026-12-28T00:30:00+00:00 | 分类：地缘 | 影响级别：中
+- 来源：MarketWatch | 时间：2026-12-28T15:00:00+00:00 | 分类：地缘 | 影响级别：中
 - 链接：https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories
 - 摘要：原文要点：The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
@@ -293,7 +297,7 @@
 
 
 ## 六、A股可能受影响方向
-油气开采、油服工程、煤化工替代、航空、物流、化纤、塑料制品、炼化、出口链、银行外汇业务、造纸、美元负债较高企业、黄金、跨境电商、半导体设备、半导体材料、精密零部件、受限晶圆厂、晶圆代工、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
+出口链、银行外汇业务、航空、造纸、美元负债较高企业、黄金、跨境电商、半导体设备、半导体材料、精密零部件、受限晶圆厂、晶圆代工、黄金矿山、贵金属、成长风格、创新药、半导体、黄金珠宝零售、高负债行业、房地产链、银行贵金属业务、银行、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
 
 ## 七、明日观察重点
 - 验证国际期货价格、美元指数、美债收益率与A股相关板块是否同向确认。

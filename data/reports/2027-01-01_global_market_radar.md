@@ -5,6 +5,18 @@
 > 本报告基于公开 RSS 信息和本地规则生成，只做产业链观察和风险提示，不构成投资建议。
 
 ## 一、高影响事件
+### The strongest El Niño in decades is set to push up shipping and food prices in 2027
+- 来源：CNBC World | 时间：2027-01-01T05:01:01+00:00 | 分类：AI算力 | 影响级别：高
+- 链接：https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+- 摘要：原文要点：The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
+- 产业链推演：航运：运价上涨利好航运公司和部分港口，但出口制造和跨境电商面临物流成本和交付周期压力。地缘扰动导致绕航时，集运和油运弹性更强；需求复苏驱动时，港口吞吐和外贸链条更值得跟踪。
+- 正向方向：航运、港口、造船
+- 负向方向：出口制造、跨境电商
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：航运、港口、造船
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内航运、港口、造船的情绪强弱，同时跟踪出口制造、跨境电商是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
+
 ### Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes
 - 来源：CNBC World | 时间：2026-12-31T20:07:56+00:00 | 分类：能源 | 影响级别：高
 - 链接：https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html
@@ -30,32 +42,6 @@
 - A股观察映射：油气开采、油服工程、航运、港口、造船、航空
 - 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代、航运、港口的情绪强弱，同时跟踪航空、物流、化纤、塑料制品、出口制造是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
-
-### 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report
-- 来源：CNBC World | 时间：2026-12-31T21:09:58+00:00 | 分类：宏观 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html
-- 摘要：原文要点：The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.
-- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
-
-美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
-- 正向方向：油气开采、油服工程、煤化工替代、黄金、成长风格、创新药、半导体
-- 负向方向：航空、物流、化纤、塑料制品、高负债行业、房地产链
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：油气开采、油服工程、黄金、成长风格、创新药、航空
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代、黄金、成长风格的情绪强弱，同时跟踪航空、物流、化纤、塑料制品、高负债行业是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
-
-### The strongest El Niño in decades is set to push up shipping and food prices in 2027
-- 来源：CNBC Technology | 时间：2027-01-01T05:01:01+00:00 | 分类：AI算力 | 影响级别：高
-- 链接：https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
-- 摘要：原文要点：The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
-- 产业链推演：航运：运价上涨利好航运公司和部分港口，但出口制造和跨境电商面临物流成本和交付周期压力。地缘扰动导致绕航时，集运和油运弹性更强；需求复苏驱动时，港口吞吐和外贸链条更值得跟踪。
-- 正向方向：航运、港口、造船
-- 负向方向：出口制造、跨境电商
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：航运、港口、造船
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内航运、港口、造船的情绪强弱，同时跟踪出口制造、跨境电商是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
 
 ### Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk
 - 来源：CNBC Technology | 时间：2026-12-31T00:24:13+00:00 | 分类：AI算力 | 影响级别：高
@@ -95,36 +81,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，权益估值和成长风格先定价内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### 10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report
-- 来源：CNBC World | 时间：2026-12-31T21:09:58+00:00 | 分类：宏观 | 影响级别：高
-- 链接：https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html
-- 摘要：原文要点：The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.
-- 产业链推演：原油：原油上涨通常先抬升能源通胀预期，上游油气资源与油服订单情绪受益；中游炼化需看库存收益、裂解价差和成品油调价窗口；下游航空、物流、化纤和塑料制品面临燃料或原料成本压力。若油价由供给冲击驱动，情绪反应更快；若由需求改善驱动，下游压力可能被销量修复部分抵消。
-
-美联储利率：降息预期升温有利于全球风险偏好和成长股估值，也通常支撑黄金；加息或高利率维持会压制高估值资产和高负债行业。A股映射需结合北向资金、人民币汇率和国内政策节奏。
-- 正向方向：油气开采、油服工程、煤化工替代、黄金、成长风格、创新药、半导体
-- 负向方向：航空、物流、化纤、塑料制品、高负债行业、房地产链
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：油气开采、油服工程、黄金、成长风格、创新药、航空
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内油气开采、油服工程、煤化工替代、黄金、成长风格的情绪强弱，同时跟踪航空、物流、化纤、塑料制品、高负债行业是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：宏观变量反转较快，需警惕政策表态、美元利率和风险偏好变化导致映射失效。
-
 ### Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova
 - 来源：CNBC Technology | 时间：2026-12-30T16:43:50+00:00 | 分类：海外股市 | 影响级别：低
 - 链接：https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html
 - 摘要：原文要点：The Investing Club holds its "Morning Meeting" every weekday at 10:20 a.m. ET.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+3；价格 1-2周；经营 1-3个月；业绩 1个季度以上
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+3内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### How the stock market has been transformed heading into 2027
-- 来源：MarketWatch | 时间：2026-12-31T18:16:00+00:00 | 分类：海外股市 | 影响级别：低
-- 链接：https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories
-- 摘要：原文要点：Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -147,22 +107,22 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
+### The strongest El Niño in decades is set to push up shipping and food prices in 2027
+- 来源：CNBC World | 时间：2027-01-01T05:01:01+00:00 | 分类：AI算力 | 影响级别：高
+- 链接：https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
+- 摘要：原文要点：The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
+- 产业链推演：航运：运价上涨利好航运公司和部分港口，但出口制造和跨境电商面临物流成本和交付周期压力。地缘扰动导致绕航时，集运和油运弹性更强；需求复苏驱动时，港口吞吐和外贸链条更值得跟踪。
+- 正向方向：航运、港口、造船
+- 负向方向：出口制造、跨境电商
+- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
+- A股观察映射：航运、港口、造船
+- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内航运、港口、造船的情绪强弱，同时跟踪出口制造、跨境电商是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
+
 ### Trump taps EPA boss Lee Zeldin for acting UN ambassador
 - 来源：CNBC World | 时间：2026-12-31T22:58:21+00:00 | 分类：AI算力 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html
 - 摘要：原文要点：Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.
-- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
-- 正向方向：无
-- 负向方向：无
-- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
-- A股观察映射：暂无明确映射
-- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
-
-### FAA strikes deal for potential stake in AI firm Air Space Intelligence
-- 来源：CNBC World | 时间：2026-12-31T21:18:13+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
-- 摘要：原文要点：The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -195,10 +155,10 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### This tiny Asian country is set to be the first to fly tourists in air taxis
-- 来源：CNBC World | 时间：2026-12-30T23:13:14+00:00 | 分类：AI算力 | 影响级别：中
-- 链接：https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html
-- 摘要：原文要点：Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.
+### FAA strikes deal for potential stake in AI firm Air Space Intelligence
+- 来源：CNBC World | 时间：2026-12-31T21:18:13+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html
+- 摘要：原文要点：The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.
 - 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
 - 正向方向：无
 - 负向方向：无
@@ -207,17 +167,17 @@
 - 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
 - 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
-### The strongest El Niño in decades is set to push up shipping and food prices in 2027
-- 来源：CNBC Technology | 时间：2027-01-01T05:01:01+00:00 | 分类：AI算力 | 影响级别：高
-- 链接：https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html
-- 摘要：原文要点：The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.
-- 产业链推演：航运：运价上涨利好航运公司和部分港口，但出口制造和跨境电商面临物流成本和交付周期压力。地缘扰动导致绕航时，集运和油运弹性更强；需求复苏驱动时，港口吞吐和外贸链条更值得跟踪。
-- 正向方向：航运、港口、造船
-- 负向方向：出口制造、跨境电商
-- 影响周期：情绪 T+0至T+3，资源与成本敏感板块先反应；价格 1-2周，现货报价、长协谈判和库存重估开始体现；经营 1-3个月，毛利率和订单价格逐步传导；业绩 1个季度以上，需要财报验证成本或利润弹性
-- A股观察映射：航运、港口、造船
-- 交易观察：仅作观察映射：短线关注T+0至T+3，资源与成本敏感板块先反应内航运、港口、造船的情绪强弱，同时跟踪出口制造、跨境电商是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
-- 风险提示：产业链传导存在库存、长协价格、套保和订单确认滞后，不能直接等同于上市公司业绩变化。
+### OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1
+- 来源：CNBC Technology | 时间：2027-01-01T11:00:01+00:00 | 分类：AI算力 | 影响级别：中
+- 链接：https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html
+- 摘要：原文要点：The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+2，主题情绪和供应链预期先升温；价格 2-4周，订单、排产、招标和渠道数据决定持续性；经营 1-2个季度，供应链收入确认逐步落地；业绩 2个季度以上，需观察量产节奏和利润率
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+2，主题情绪和供应链预期先升温内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
 
 ### What to know before giving personal AI agents access to your data or money
 - 来源：CNBC Technology | 时间：2026-12-31T17:00:01+00:00 | 分类：AI算力 | 影响级别：中
@@ -247,6 +207,18 @@
 
 
 ## 五、地缘风险
+### Will the Iran war end in 2027? Why experts see a prolonged standoff
+- 来源：CNBC World | 时间：2027-01-01T08:05:30+00:00 | 分类：地缘 | 影响级别：中
+- 链接：https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html
+- 摘要：原文要点：A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027
+- 产业链推演：暂未命中明确产业链规则，需结合后续价格、订单或政策数据继续观察。
+- 正向方向：无
+- 负向方向：无
+- 影响周期：情绪 T+0至T+3，避险和风险偏好快速切换；价格 数日至2周，能源、黄金、航运和汇率价格波动放大；经营 1-3个月，物流、订单和成本扰动显现；业绩 1个季度以上，需确认冲突持续时间和制裁影响
+- A股观察映射：暂无明确映射
+- 交易观察：仅作观察映射：短线关注T+0至T+3，避险和风险偏好快速切换内相关方向的情绪强弱，同时跟踪成本承压方向是否出现成本、订单或汇率压力。若后续价格与成交量不能配合，主题持续性需下修。
+- 风险提示：未命中明确规则，可能只是孤立消息；需等待权威数据、价格走势或公司公告确认。
+
 ### China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says
 - 来源：CNBC World | 时间：2026-12-31T17:03:21+00:00 | 分类：地缘 | 影响级别：中
 - 链接：https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html
@@ -311,7 +283,7 @@
 
 
 ## 六、A股可能受影响方向
-油气开采、油服工程、煤化工替代、航空、物流、化纤、塑料制品、炼化、航运、港口、造船、出口制造、跨境电商、黄金、成长风格、创新药、半导体、高负债行业、房地产链、银行、黄金矿山、贵金属、黄金珠宝零售、银行贵金属业务、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
+航运、港口、造船、出口制造、跨境电商、物流、油气开采、油服工程、煤化工替代、航空、化纤、塑料制品、炼化、黄金矿山、贵金属、黄金珠宝零售、银行贵金属业务、电力设备、变压器、储能、UPS、温控、高耗能IDC、云计算
 
 ## 七、明日观察重点
 - 验证国际期货价格、美元指数、美债收益率与A股相关板块是否同向确认。
